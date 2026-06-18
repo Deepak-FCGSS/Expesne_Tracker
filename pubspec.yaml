@@ -1,0 +1,47 @@
+name: expense
+description: Expense Tracker - production-ready Flutter app with Bloc, SQLite, and Gemini AI.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.7
+  sqflite: ^2.4.2
+  path: ^1.9.1
+  path_provider: ^2.1.5
+  http: ^1.4.0
+  image_picker: ^1.1.2
+  permission_handler: ^12.0.1
+  connectivity_plus: ^6.1.4
+  intl: ^0.20.2
+  get_it: ^8.0.3
+  flutter_image_compress: ^2.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/Expensse_tracker_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#1565C0"
+  adaptive_icon_foreground: "assets/images/app_icon_foreground.png"
+  web:
+    generate: false
+  windows:
+    generate: false
